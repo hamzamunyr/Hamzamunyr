@@ -18,6 +18,8 @@ I am a Software Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGB
 
 - :seedling: Exploring Technical Content Writing.
 
+- :video_game: I built [UnblockedVault](https://www.unblockedvault.com), a free browser games site made with Next.js.
+
 - :zap: In my free time, I like to learn new things.
 
 - :mailbox:How to reach me: <a href="https://www.linkedin.com/in/hamzamunyr/">
