@@ -1,3 +1,7 @@
+# Hamza Munir
+
+GTM engineer and software engineer in Lahore, Pakistan. Website: [hamzamunir.com](https://hamzamunir.com/)
+
 <div id="badges">
   <a href="https://www.linkedin.com/in/hamzamunyr/">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
@@ -13,7 +17,7 @@
 ---
 
 ### About Me :
-I am a Software Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from Pakistan. My website is [hamzamunir.com](https://hamzamunir.com/). I run [The Pixel Serve](https://thepixelserve.com/).
+I am Hamza Munir, a GTM engineer and software engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> from Lahore, Pakistan. I run [The Pixel Serve](https://thepixelserve.com/), where I build cold email and LinkedIn outreach systems for B2B businesses. You can read more on [my website](https://hamzamunir.com/).
 
 - :telescope: I’m working as a Software Engineer and contributing to frontend and backend for building web applications.
 
@@ -44,7 +48,7 @@ I am a Software Engineer <img src="https://media.giphy.com/media/WUlplcMpOCEmTGB
 ---
 
 ### :fire: My Stats :
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=your-github-username&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hamzamunyr&layout=compact&theme=vision-friendly-dark)](https://github.com/anuraghazra/github-readme-stats)
 
 
 ---
